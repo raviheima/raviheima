@@ -5,7 +5,7 @@
  **Hola** 
   
   <div align="center" class="delayed-animation">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1000&color=808080&center=true&vCenter=true&width=600&lines=不怕慢%2C只怕站" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&size=14&duration=4000&pause=1000&color=808080&center=true&vCenter=true&width=600&lines=%E4%B8%8D%E6%80%95%E6%85%A2%EF%BC%8C%E5%8F%AA%E6%80%95%E7%AB%99" alt="Typing SVG" />
 </div>
   
   [![Blog](https://img.shields.io/badge/Blog-raviheima-00d9ff?style=for-the-badge&logo=hack-the-box&logoColor=white)](https://raviheima.short.gy/blog)
