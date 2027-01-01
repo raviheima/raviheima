@@ -16,7 +16,7 @@
 ## Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [How to install DVWA on Android &lpar;proot-distro&rpar;](https://raviheima.me/mobile/how-to-install-dvwa-on-android-proot/)
+- [How To Install DVWA on Android &lpar;proot&rpar;](https://raviheima.me/mobile/how-to-install-dvwa-on-android-proot/)
 - [THM Basic Pentest Walkthrough.](https://raviheima.me/hacking/thm-basic-pentest-walkthrough/)
 - [How To Install DVWA On Linux](https://raviheima.me/linux/how-to-install-dvwa-on-linux/)
 - [DVWA Series #0: What It Is and How to Set It Up](https://raviheima.me/security/dvwa-series-0-what-it-is-and-how-to-set-it-up/)
